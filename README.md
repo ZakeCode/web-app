@@ -1,6 +1,6 @@
-# Project Name
+# web-app
 
-> One-line description of what this does and why it exists.
+> A personal sandbox for building and experimenting with a Node.js/JavaScript web application.
 
 <p>
   <img src="https://img.shields.io/badge/status-active-brightgreen" />
@@ -9,33 +9,32 @@
 
 ## ✨ Overview
 
-A short paragraph on the problem this solves or the idea behind it — what prompted you to build it, and what it does.
+A scaffold for a Node.js/JavaScript web app project, used for learning and experimenting with the stack.
 
 ## 🚀 Getting Started
 
 ### Prerequisites
 
-- [ ] Language/runtime + version (e.g. Go 1.22+, Node 20+, Rust 1.78+)
-- [ ] Any external services or accounts needed
+- [ ] Node 20+
 
 ### Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/REPO_NAME.git
-cd REPO_NAME
-# install steps here
+git clone https://github.com/ZakeCode/web-app.git
+cd web-app
+npm install
 ```
 
 ### Usage
 
 ```bash
-# example command to run it
+npm run dev
 ```
 
 ## 🛠️ Built With
 
-- Language / framework
-- Key libraries
+- Node.js
+- JavaScript
 
 ## 🗺️ Roadmap
 
